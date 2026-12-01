@@ -46,6 +46,7 @@
   .cards { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px; }
   .card { display:flex; flex-direction:column; justify-content:space-between; min-height:270px; height:100%; padding:48px; color:#111; text-decoration:none; }
   .card:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
+  .pic { display:block; width:calc(100% + 96px); height:200px; margin:-48px -48px 32px; object-fit:cover; }
   .c1 { background:#b388ff; color:#111; }
   .c2 { background:#ff2d6b; color:#fff;}
   .c3 { background:#c6f700; color:#111;}
@@ -80,7 +81,8 @@
     <!-- To add another map: copy one <li>, change the link, title, description and the colour class (c1, c2, c3). -->
     <li>
       <a class="card c1" href="energy-vulnerability/">
-        <span>
+	  <img class="pic" src="images/map1.png" alt="Preview of the energy vulnerability map">
+      <span>
           <span class="t">Energy vulnerability, Padova</span>
           <span class="d">Sociodemographic, building and energy indicators for each urban unit, with the methodology of every indicator.</span>
         </span>
